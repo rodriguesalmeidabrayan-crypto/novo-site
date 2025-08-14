@@ -1,0 +1,55 @@
+body {
+ color: white;
+ background: rgb(0, 0, 0);
+ margin: 29px;
+ font-family: "Oswald", sans-serif;
+}
+header{
+border-bottom: solid 5px rgba(87, 231, 231, 0.678);
+padding: 29px;
+font-size: 20px;
+color: rgb(17, 107, 211)
+}
+.chamada-texto{
+    background: rgb(10, 47, 61);
+    padding-bottom: 50px;
+    display: flex;
+    justify-content: center;
+}
+.chamada-texto {
+ margin-right: 10%;
+}
+
+h1{
+font-size: 68px;
+}
+p {
+    font-size: 30px;
+}
+img {
+ height: 280px;
+
+}
+
+
+.categoria-videos {
+ display: flex;
+ overflow-x: auto;
+gap: 20px;
+
+}
+
+.filmes-videos{
+padding-left: 20px;
+padding-right: 20px;
+background: rgb(10, 42, 63);
+
+}
+
+.filmes-videos img {
+opacity: 0.7;
+}
+
+
+
+
